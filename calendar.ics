@@ -17,17 +17,6 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bedf4db96dee153611bd@kokugo-kenkyukai-info
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261129T130000
-DTEND;TZID=Asia/Tokyo:20261129T140000
-SUMMARY:日本文学協会 11月例会（シンポジウム）
-DESCRIPTION:時間: 13:00〜 (12:30受付)\n申込方法: 日本文学協
- 会のサイトから: http://nihonbungaku.server-shared.com/\n情報源: 
- http://nihonbungaku.server-shared.com/\n一覧: https://upopotennis-gif.gi
- thub.io/kokugo-kenkyukai-info/
-END:VEVENT
-BEGIN:VEVENT
 UID:90e552dc8a81a5e2109a@kokugo-kenkyukai-info
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Asia/Tokyo:20261201T120000
