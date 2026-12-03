@@ -79,6 +79,18 @@ DESCRIPTION:時間: 13:00〜16:30 (受付12:30〜)\n申込締切: 2026-12-1
  upopotennis-gif.github.io/kokugo-kenkyukai-info/
 END:VEVENT
 BEGIN:VEVENT
+UID:5992d65dcc2058a6fb16@kokugo-kenkyukai-info
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270220T133000
+DTEND;TZID=Asia/Tokyo:20270220T163000
+SUMMARY:日本読書学会 公開オンラインシンポジウム「学習
+ 情報センターとしての学校図書館の可能性」
+DESCRIPTION:時間: 13:30〜16:30\n申込締切: 2027-02-14\n申込方法: 
+ 参加申込サイトから: https://sites.google.com/jissen.ac.jp/sl-rele
+ vance/home (2/14まで)\n一覧: https://upopotennis-gif.github.io/kokugo-
+ kenkyukai-info/
+END:VEVENT
+BEGIN:VEVENT
 UID:c8d8224c0bdb62364372@kokugo-kenkyukai-info
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270306
