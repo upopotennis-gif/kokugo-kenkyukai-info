@@ -50,6 +50,20 @@ DESCRIPTION:時間: 15:30〜18:30\n申込締切: 2026-12-22\n申込方法:
  popotennis-gif.github.io/kokugo-kenkyukai-info/
 END:VEVENT
 BEGIN:VEVENT
+UID:6c8ccd22bcab7da07a94@kokugo-kenkyukai-info
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20261226T210000
+DTEND;TZID=Asia/Tokyo:20261226T223000
+SUMMARY:第47回 今日も明日も授業道オンライン交流会（評
+ 論文の読解が動き出す！生成AIと作る新しい授業デザイ
+ ン）
+DESCRIPTION:時間: 21:00〜22:30 (希望者は23:00まで)\n申込締切: 
+ 2026-12-26\n申込方法: 申込フォーム: https://docs.google.com/form
+ s/d/e/1FAIpQLSfnA9d_8monWjrRBClAAYrmh2J3nVgi_hwvYLYtELhzNNIu4w/viewform (1
+ 2/26 18:00まで)\n情報源: https://naomi-sensei.com/event/jugyodo-47/\n
+ 一覧: https://upopotennis-gif.github.io/kokugo-kenkyukai-info/
+END:VEVENT
+BEGIN:VEVENT
 UID:935d5b184de033085ab2@kokugo-kenkyukai-info
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Asia/Tokyo:20270109T140000
