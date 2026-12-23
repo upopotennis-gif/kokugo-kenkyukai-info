@@ -1,49 +1,47 @@
-[
- {"name": "今日も明日も授業道 オンライン勉強会（第45回）", "eventDate": "2026-08-22", "deadline": "2026-08-20", "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "黒瀬直美 第34回今日も明日も授業道オンライン交流会", "eventDate": "2024-08-24", "deadline": "2024-08-23", "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "國學院大學国語教育研究会 第58回月例会", "eventDate": "2027-01-30", "deadline": null, "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": null, "time": "17:00〜"},
- {"name": "國學院大學国語教育研究会 第56回月例会", "eventDate": "2026-09-26", "deadline": "2026-09-25", "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": null, "time": null},
- {"name": "大村はま生誕120年記念研究大会 横浜大会", "eventDate": "2026-10-10", "deadline": "2026-09-30", "source": "https://omurahama-kokugo.com/", "apply": null, "time": "10:00〜16:50 (受付 9:30)"},
- {"name": "國學院大學国語教育研究会 第14回大会", "eventDate": "2026-12-12", "deadline": "2026-12-06", "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": "https://forms.gle/21q3o4LcL7qdN87q6", "time": "14:00〜17:20（受付13:30）"},
- {"name": "現代文作問勉強会202408", "eventDate": "2024-08-24", "deadline": "2024-08-21", "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "日本国語教育学会研究部 令和8年度第1回公開研究会", "eventDate": "2026-09-27", "deadline": "2026-09-23", "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "全国漢文教育学会 研究発表会・シンポジウム", "eventDate": "2026-09-26", "deadline": null, "source": "https://www.zenkankyo.gr.jp/", "apply": null, "time": null},
- {"name": "日本文学協会 11月例会（シンポジウム）", "eventDate": "2026-11-29", "deadline": null, "source": "http://nihonbungaku.server-shared.com/", "apply": "日本文学協会のサイトから: http://nihonbungaku.server-shared.com/", "time": "13:00〜 (12:30受付)"},
- {"name": "日本国語教育学会 高等学校部会 第90回研究会", "eventDate": "2026-11-07", "deadline": null, "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": null, "time": "14:30〜17:30"},
- {"name": "国語教育史と実践に学ぶ会 第252回研究会", "eventDate": "2026-09-12", "deadline": "2026-09-09", "source": "https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html", "apply": null, "time": null},
- {"name": "国語教育史と実践に学ぶ会 第255回研究会", "eventDate": "2026-12-26", "deadline": "2026-12-22", "source": "https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html", "apply": "美谷島秀明先生へメール: biyajima@waseda.jp ／ 出席フォーム: https://forms.cloud.microsoft/r/bD05dGzQzE (12/22まで)", "time": "15:30〜18:30"},
- {"name": "国語教育史と実践に学ぶ会 第254回研究会", "eventDate": "2026-11-21", "deadline": "2026-11-18", "source": "https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html", "apply": "美谷島秀明先生へメール: biyajima@waseda.jp ／ 出席フォーム: https://forms.cloud.microsoft/r/K8tGXeUJUa (11/18まで)", "time": "15:30〜18:30"},
- {"name": "國學院大學国語教育研究会 第57回月例会", "eventDate": "2026-11-14", "deadline": "2026-11-13", "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": "申込フォーム: https://forms.gle/euLEFzyrCNV469iz8 (11/13まで)", "time": "第1部 14:00〜16:30頃 ／ 第2部 17:00〜19:00頃 ／ 第3部(懇親会) 19:30頃〜"},
- {"name": "国語教育史と実践に学ぶ会 第256回研究会", "eventDate": "2027-03-27", "deadline": null, "source": "https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html", "apply": "美谷島秀明先生へメール: biyajima@waseda.jp", "time": "15:30〜18:30"},
- {"name": "第13回コテキリの会（同志社大学古典教材開発研究センター）", "eventDate": "2026-09-06", "deadline": null, "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "若手がつくる国語教育研究会 8月例会", "eventDate": "2024-08-19", "deadline": null, "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "國學院大學國文學會 秋季大会", "eventDate": "2026-11-21〜2026-11-22", "deadline": null, "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": null, "time": null},
- {"name": "日本国語教育学会 和歌山地区研究集会", "eventDate": "2026-10-10", "deadline": null, "source": "http://nikkokug.org/", "apply": null, "time": "12:50〜17:00"},
- {"name": "国語教育史と実践に学ぶ会 第253回研究会", "eventDate": "2026-10-17", "deadline": "2026-10-12", "source": "https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html", "apply": "美谷島秀明先生へメール: biyajima@waseda.jp ／ 出席フォーム: https://forms.cloud.microsoft/r/LG1BuFM5QH (10/12まで)", "time": "15:30〜18:30"},
- {"name": "日本国語教育学会 国語教育全国大会（第87回）", "eventDate": "2024-08-09〜2024-08-10", "deadline": "2024-08-06", "source": "Padlet既存投稿", "apply": null, "time": null},
- {"name": "日本国語教育学会 新潟支部総会・研究会", "eventDate": "2026-10-04", "deadline": null, "source": "http://nikkokug.org/", "apply": null, "time": "13:00〜16:30"},
- {"name": "國學院大學国語教育研究会 第59回月例会", "eventDate": "2027-03-13", "deadline": null, "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定", "apply": null, "time": "17:00〜"},
- {"name": "早稲田大学国語教育学会 2026年度秋季例会（第309回・第20回学生会員研究発表会）", "eventDate": "2026-10-31", "deadline": null, "source": "https://assoc-w-kokukyou.w.waseda.jp/", "apply": null, "time": "13:00〜 (対面 12:30開場)"},
- {"name": "教育関連学会連絡協議会 第25回アジアAHRD大会", "eventDate": "2026-11-05〜2026-11-08", "deadline": null, "source": "https://ed-asso.jp/", "apply": null, "time": null},
- {"name": "全国大学国語教育学会 秋季大会（鳥取大会）", "eventDate": "2026-10-24〜2026-10-25", "deadline": null, "source": "https://www.jtsj.org/taikai", "apply": null, "time": null},
- {"name": "日本国語教育学会 企画・情報部主催 国語授業力アップへの実践セミナー", "eventDate": "2026-10-04", "deadline": null, "source": "http://nikkokug.org/", "apply": null, "time": "14:00〜16:30"},
- {"name": "全国漢文教育学会 第42回（通算72回）大会", "eventDate": "2027-06-19", "deadline": "2026-12-31", "source": "https://www.zenkankyo.gr.jp/info/info_society/1812/", "apply": null, "time": null},
- {"name": "浜本純逸先生を囲む会（鳥取）", "eventDate": "2026-10-23", "deadline": "2026-09-30", "source": "メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:浜本純逸先生を囲む会のご案内", "apply": "高山実佐先生へメール: m-takayama@kokugakuin.ac.jp (氏名・所属・出席形態[第1部/第2部/両方]を記載)", "time": "第1部 15:00〜18:00 ／ 第2部 18:30〜20:00"},
- {"name": "これからの高校国語教育研究会 第36回例会", "eventDate": "2026-11-22", "deadline": "2026-11-13", "source": "メール:これからの高校国語教育研究会(korekoku@gmail.com)/件名:【これからの国語教育研究会】11月例会 参加申し込みのご案内", "apply": "申込フォーム(懇親会の申込も同フォーム): https://forms.gle/d3KLt1HJkoQXzyRU8 (11/13まで)", "time": "15:00〜"},
- {"name": "日本国語教育学会 中学校部会公開研究会", "eventDate": "2026-10-31", "deadline": "2026-10-30", "source": "http://nikkokug.org/bukai.html", "apply": null, "time": "14:00〜16:30"},
- {"name": "第46回今日も明日も授業道オンライン交流会（生成AI×文学）", "eventDate": "2026-10-31", "deadline": "2026-10-31", "source": "メール:黒瀬直美(purple98521@gmail.com)/件名:【ご案内】第46回今日も明日も授業道オンライン交流会　生成AI×文学", "apply": "申込フォーム: https://forms.gle/nExZx938MWRCcS9G9 (10/31 18:00まで)", "time": "21:00〜22:30 (希望者は23:00まで)"},
- {"name": "全国大学国語教育学会 春季大会（玉川大学）", "eventDate": "2027-05-22〜2027-05-23", "deadline": null, "source": "https://www.jtsj.org/taikai", "apply": null, "time": null},
- {"name": "日本国語教育学会 大学部会 第2回研究会", "eventDate": "2026-11-28", "deadline": "2026-11-25", "source": "http://nikkokug.org/posts/bukai6.html", "apply": null, "time": "15:00〜17:30"},
- {"name": "日本国語教育学会 山形支部研究会", "eventDate": "2026-11-14", "deadline": "2026-10-30", "source": "http://nikkokug.org/posts/activity1.html", "apply": "渡部美千恵先生へメール: toyodasho@nagai-ed.jp", "time": "14:00〜16:00"},
- {"name": "日本国語教育学会 千葉支部 夷隅地区研究集会", "eventDate": "2027-01-30", "deadline": "2026-12-18", "source": "http://nikkokug.org/posts/tikukenkyu5.html", "apply": null, "time": "13:00〜16:30 (受付12:30〜)"},
- {"name": "東京学芸大学附属国際中等教育学校 第10回公開研究会", "eventDate": "2026-11-21", "deadline": "2026-11-15", "source": "https://www.iss.oizumi.u-gakugei.ac.jp/2026/16130/", "apply": "申込フォーム(Peatix): https://peatix.com/event/5190844 (11/15まで・当日参加も可)", "time": "9:00〜17:00 (予定)"},
- {"name": "早稲田大学国語教育学会 漢文教育研究会 第2回例会", "eventDate": "2026-11-21", "deadline": null, "source": "https://assoc-w-kokukyou.w.waseda.jp/", "apply": null, "time": null},
- {"name": "早稲田大学国語教育学会 漢文教育研究会 第3回例会", "eventDate": "2027-03-06", "deadline": null, "source": "https://assoc-w-kokukyou.w.waseda.jp/", "apply": null, "time": null},
- {"name": "全国大学国語教育学会 鳥取大会 公開講座", "eventDate": "2027-01-09", "deadline": null, "source": "https://sites.google.com/view/jtsj2026tottori/home", "apply": null, "time": "14:00〜17:00"},
- {"name": "川崎市立橘高等学校 公開授業 国語「現代の国語」", "eventDate": "2026-12-01", "deadline": "2026-11-30", "source": "文書:8川教橘全第168号 令和8年度川崎市立橘高等学校「公開授業」の周知及び参加について（依頼）", "apply": "案内文書（8川教橘全第168号）の二次元コードから（川崎市立学校教員向け）", "time": "12:00〜12:50"},
- {"name": "川崎市立橘高等学校 公開授業 国語「論理国語」", "eventDate": "2026-12-09", "deadline": "2026-12-08", "source": "文書:8川教橘全第168号 令和8年度川崎市立橘高等学校「公開授業」の周知及び参加について（依頼）", "apply": "案内文書（8川教橘全第168号）の二次元コードから（川崎市立学校教員向け）", "time": "14:35〜15:25"},
- {"name": "全国大学国語教育学会 秋季大会（福島大学）", "eventDate": "2027-11-13〜2027-11-14", "deadline": null, "source": "https://www.jtsj.org/taikai", "apply": null, "time": null},
- {"name": "日本読書学会 公開オンラインシンポジウム「学習情報センターとしての学校図書館の可能性」", "eventDate": "2027-02-20", "deadline": "2027-02-14", "source": "メール:日本読書学会事務局(noreply.smoosy@atlas.jp)/件名:【日本読書学会】[JRA2026-008]公開オンラインシンポジウムのご案内（学会員からの情報提供）", "apply": "参加申込サイトから: https://sites.google.com/jissen.ac.jp/sl-relevance/home (2/14まで)", "time": "13:30〜16:30"},
- {"name": "第47回 今日も明日も授業道オンライン交流会（評論文の読解が動き出す！生成AIと作る新しい授業デザイン）", "eventDate": "2026-12-26", "deadline": "2026-12-26", "source": "https://naomi-sensei.com/event/jugyodo-47/", "apply": "申込フォーム: https://docs.google.com/forms/d/e/1FAIpQLSfnA9d_8monWjrRBClAAYrmh2J3nVgi_hwvYLYtELhzNNIu4w/viewform (12/26 18:00まで)", "time": "21:00〜22:30 (希望者は23:00まで)"},
- {"name": "国語探究研究会 第257回", "eventDate": "2026-12-23", "deadline": null, "source": "メール:Facebookの国語探究研究会(groupupdates@facebookmail.com)/件名:【案内】第257回 国語探究研究会", "apply": null, "time": "18:30〜20:30"}
+[{"name":"今日も明日も授業道 オンライン勉強会（第45回）","eventDate":"2026-08-22","deadline":"2026-08-20","source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"黒瀬直美 第34回今日も明日も授業道オンライン交流会","eventDate":"2024-08-24","deadline":"2024-08-23","source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"國學院大學国語教育研究会 第58回月例会","eventDate":"2027-01-30","deadline":null,"source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":null,"time":"17:00〜"}
+,{"name":"國學院大學国語教育研究会 第56回月例会","eventDate":"2026-09-26","deadline":"2026-09-25","source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":null,"time":null}
+,{"name":"大村はま生誕120年記念研究大会 横浜大会","eventDate":"2026-10-10","deadline":"2026-09-30","source":"https://omurahama-kokugo.com/","apply":null,"time":"10:00〜16:50 (受付 9:30)"}
+,{"name":"國學院大學国語教育研究会 第14回大会","eventDate":"2026-12-12","deadline":"2026-12-06","source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":"https://forms.gle/21q3o4LcL7qdN87q6","time":"14:00〜17:20（受付13:30）"}
+,{"name":"現代文作問勉強会202408","eventDate":"2024-08-24","deadline":"2024-08-21","source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"日本国語教育学会研究部 令和8年度第1回公開研究会","eventDate":"2026-09-27","deadline":"2026-09-23","source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"全国漢文教育学会 研究発表会・シンポジウム","eventDate":"2026-09-26","deadline":null,"source":"https://www.zenkankyo.gr.jp/","apply":null,"time":null}
+,{"name":"日本文学協会 11月例会（シンポジウム）","eventDate":"2026-11-29","deadline":null,"source":"http://nihonbungaku.server-shared.com/","apply":"日本文学協会のサイトから: http://nihonbungaku.server-shared.com/","time":"13:00〜 (12:30受付)"}
+,{"name":"日本国語教育学会 高等学校部会 第90回研究会","eventDate":"2026-11-07","deadline":null,"source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":null,"time":"14:30〜17:30"}
+,{"name":"国語教育史と実践に学ぶ会 第252回研究会","eventDate":"2026-09-12","deadline":"2026-09-09","source":"https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html","apply":null,"time":null}
+,{"name":"国語教育史と実践に学ぶ会 第255回研究会","eventDate":"2026-12-26","deadline":"2026-12-22","source":"https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html","apply":"美谷島秀明先生へメール: biyajima@waseda.jp ／ 出席フォーム: https://forms.cloud.microsoft/r/bD05dGzQzE (12/22まで)","time":"15:30〜18:30"}
+,{"name":"国語教育史と実践に学ぶ会 第254回研究会","eventDate":"2026-11-21","deadline":"2026-11-18","source":"https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html","apply":"美谷島秀明先生へメール: biyajima@waseda.jp ／ 出席フォーム: https://forms.cloud.microsoft/r/K8tGXeUJUa (11/18まで)","time":"15:30〜18:30"}
+,{"name":"國學院大學国語教育研究会 第57回月例会","eventDate":"2026-11-14","deadline":"2026-11-13","source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":"申込フォーム: https://forms.gle/euLEFzyrCNV469iz8 (11/13まで)","time":"第1部 14:00〜16:30頃 ／ 第2部 17:00〜19:00頃 ／ 第3部(懇親会) 19:30頃〜"}
+,{"name":"国語教育史と実践に学ぶ会 第256回研究会","eventDate":"2027-03-27","deadline":null,"source":"https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html","apply":"美谷島秀明先生へメール: biyajima@waseda.jp","time":"15:30〜18:30"}
+,{"name":"第13回コテキリの会（同志社大学古典教材開発研究センター）","eventDate":"2026-09-06","deadline":null,"source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"若手がつくる国語教育研究会 8月例会","eventDate":"2024-08-19","deadline":null,"source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"國學院大學國文學會 秋季大会","eventDate":"2026-11-21〜2026-11-22","deadline":null,"source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":null,"time":null}
+,{"name":"日本国語教育学会 和歌山地区研究集会","eventDate":"2026-10-10","deadline":null,"source":"http://nikkokug.org/","apply":null,"time":"12:50〜17:00"}
+,{"name":"国語教育史と実践に学ぶ会 第253回研究会","eventDate":"2026-10-17","deadline":"2026-10-12","source":"https://assoc-w-kokukyou.w.waseda.jp/report_zissen.html","apply":"美谷島秀明先生へメール: biyajima@waseda.jp ／ 出席フォーム: https://forms.cloud.microsoft/r/LG1BuFM5QH (10/12まで)","time":"15:30〜18:30"}
+,{"name":"日本国語教育学会 国語教育全国大会（第87回）","eventDate":"2024-08-09〜2024-08-10","deadline":"2024-08-06","source":"Padlet既存投稿","apply":null,"time":null}
+,{"name":"日本国語教育学会 新潟支部総会・研究会","eventDate":"2026-10-04","deadline":null,"source":"http://nikkokug.org/","apply":null,"time":"13:00〜16:30"}
+,{"name":"國學院大學国語教育研究会 第59回月例会","eventDate":"2027-03-13","deadline":null,"source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会 2026（R8）年度後期予定","apply":null,"time":"17:00〜"}
+,{"name":"早稲田大学国語教育学会 2026年度秋季例会（第309回・第20回学生会員研究発表会）","eventDate":"2026-10-31","deadline":null,"source":"https://assoc-w-kokukyou.w.waseda.jp/","apply":null,"time":"13:00〜 (対面 12:30開場)"}
+,{"name":"教育関連学会連絡協議会 第25回アジアAHRD大会","eventDate":"2026-11-05〜2026-11-08","deadline":null,"source":"https://ed-asso.jp/","apply":null,"time":null}
+,{"name":"全国大学国語教育学会 秋季大会（鳥取大会）","eventDate":"2026-10-24〜2026-10-25","deadline":null,"source":"https://www.jtsj.org/taikai","apply":null,"time":null}
+,{"name":"日本国語教育学会 企画・情報部主催 国語授業力アップへの実践セミナー","eventDate":"2026-10-04","deadline":null,"source":"http://nikkokug.org/","apply":null,"time":"14:00〜16:30"}
+,{"name":"全国漢文教育学会 第42回（通算72回）大会","eventDate":"2027-06-19","deadline":"2026-12-31","source":"https://www.zenkankyo.gr.jp/info/info_society/1812/","apply":null,"time":null}
+,{"name":"浜本純逸先生を囲む会（鳥取）","eventDate":"2026-10-23","deadline":"2026-09-30","source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:浜本純逸先生を囲む会のご案内","apply":"高山実佐先生へメール: m-takayama@kokugakuin.ac.jp (氏名・所属・出席形態[第1部/第2部/両方]を記載)","time":"第1部 15:00〜18:00 ／ 第2部 18:30〜20:00"}
+,{"name":"これからの高校国語教育研究会 第36回例会","eventDate":"2026-11-22","deadline":"2026-11-13","source":"メール:これからの高校国語教育研究会(korekoku@gmail.com)/件名:【これからの国語教育研究会】11月例会 参加申し込みのご案内","apply":"申込フォーム(懇親会の申込も同フォーム): https://forms.gle/d3KLt1HJkoQXzyRU8 (11/13まで)","time":"15:00〜"}
+,{"name":"日本国語教育学会 中学校部会公開研究会","eventDate":"2026-10-31","deadline":"2026-10-30","source":"http://nikkokug.org/bukai.html","apply":null,"time":"14:00〜16:30"}
+,{"name":"第46回今日も明日も授業道オンライン交流会（生成AI×文学）","eventDate":"2026-10-31","deadline":"2026-10-31","source":"メール:黒瀬直美(purple98521@gmail.com)/件名:【ご案内】第46回今日も明日も授業道オンライン交流会　生成AI×文学","apply":"申込フォーム: https://forms.gle/nExZx938MWRCcS9G9 (10/31 18:00まで)","time":"21:00〜22:30 (希望者は23:00まで)"}
+,{"name":"全国大学国語教育学会 春季大会（玉川大学）","eventDate":"2027-05-22〜2027-05-23","deadline":null,"source":"https://www.jtsj.org/taikai","apply":null,"time":null}
+,{"name":"日本国語教育学会 大学部会 第2回研究会","eventDate":"2026-11-28","deadline":"2026-11-25","source":"http://nikkokug.org/posts/bukai6.html","apply":null,"time":"15:00〜17:30"}
+,{"name":"日本国語教育学会 山形支部研究会","eventDate":"2026-11-14","deadline":"2026-10-30","source":"http://nikkokug.org/posts/activity1.html","apply":"渡部美千恵先生へメール: toyodasho@nagai-ed.jp","time":"14:00〜16:00"}
+,{"name":"日本国語教育学会 千葉支部 夷隅地区研究集会","eventDate":"2027-01-30","deadline":"2026-12-18","source":"http://nikkokug.org/posts/tikukenkyu5.html","apply":null,"time":"13:00〜16:30 (受付12:30〜)"}
+,{"name":"東京学芸大学附属国際中等教育学校 第10回公開研究会","eventDate":"2026-11-21","deadline":"2026-11-15","source":"https://www.iss.oizumi.u-gakugei.ac.jp/2026/16130/","apply":"申込フォーム(Peatix): https://peatix.com/event/5190844 (11/15まで・当日参加も可)","time":"9:00〜17:00 (予定)"}
+,{"name":"早稲田大学国語教育学会 漢文教育研究会 第2回例会","eventDate":"2026-11-21","deadline":null,"source":"https://assoc-w-kokukyou.w.waseda.jp/","apply":null,"time":null}
+,{"name":"早稲田大学国語教育学会 漢文教育研究会 第3回例会","eventDate":"2027-03-06","deadline":null,"source":"https://assoc-w-kokukyou.w.waseda.jp/","apply":null,"time":null}
+,{"name":"全国大学国語教育学会 鳥取大会 公開講座","eventDate":"2027-01-09","deadline":"2027-01-04","source":"https://sites.google.com/view/jtsj2026tottori/home","apply":"受付フォーム: https://forms.gle/tpwwrwm6HkmPZGjs7 (1/4 17:00まで)","time":"14:00〜17:00"}
+,{"name":"全国大学国語教育学会 秋季大会（福島大学）","eventDate":"2027-11-13〜2027-11-14","deadline":null,"source":"https://www.jtsj.org/taikai","apply":null,"time":null}
+,{"name":"日本読書学会 公開オンラインシンポジウム「学習情報センターとしての学校図書館の可能性」","eventDate":"2027-02-20","deadline":"2027-02-14","source":"メール:日本読書学会事務局(noreply.smoosy@atlas.jp)/件名:【日本読書学会】[JRA2026-008]公開オンラインシンポジウムのご案内（学会員からの情報提供）","apply":"参加申込サイトから: https://sites.google.com/jissen.ac.jp/sl-relevance/home (2/14まで)","time":"13:30〜16:30"}
+,{"name":"第47回 今日も明日も授業道オンライン交流会（評論文の読解が動き出す！生成AIと作る新しい授業デザイン）","eventDate":"2026-12-26","deadline":"2026-12-26","source":"https://naomi-sensei.com/event/jugyodo-47/","apply":"申込フォーム: https://docs.google.com/forms/d/e/1FAIpQLSfnA9d_8monWjrRBClAAYrmh2J3nVgi_hwvYLYtELhzNNIu4w/viewform (12/26 18:00まで)","time":"21:00〜22:30 (希望者は23:00まで)"}
+,{"name":"国語探究研究会 第257回","eventDate":"2026-12-23","deadline":null,"source":"メール:Facebookの国語探究研究会(groupupdates@facebookmail.com)/件名:【案内】第257回 国語探究研究会","apply":null,"time":"18:30〜20:30"}
+,{"name":"國學院大學國文學會 国語科教育（町田守弘先生ご講演）","eventDate":"2027-06-12","deadline":null,"source":"メール:高山実佐(m-takayama@kokugakuin.ac.jp)/件名:國學院大學国語教育研究会（論稿・第17号、第58回月例会につきまして）","apply":null,"time":"午後"}
 ]

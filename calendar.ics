@@ -57,9 +57,10 @@ DTSTAMP:20260101T000000Z
 DTSTART;TZID=Asia/Tokyo:20270109T140000
 DTEND;TZID=Asia/Tokyo:20270109T170000
 SUMMARY:全国大学国語教育学会 鳥取大会 公開講座
-DESCRIPTION:時間: 14:00〜17:00\n情報源: https://sites.google.com/view
- /jtsj2026tottori/home\n一覧: https://upopotennis-gif.github.io/kokugo-ke
- nkyukai-info/
+DESCRIPTION:時間: 14:00〜17:00\n申込締切: 2027-01-04\n申込方法: 
+ 受付フォーム: https://forms.gle/tpwwrwm6HkmPZGjs7 (1/4 17:00まで)\
+ n情報源: https://sites.google.com/view/jtsj2026tottori/home\n一覧: ht
+ tps://upopotennis-gif.github.io/kokugo-kenkyukai-info/
 END:VEVENT
 BEGIN:VEVENT
 UID:c562e6298cfa2f2d4486@kokugo-kenkyukai-info
@@ -130,6 +131,16 @@ DTEND;VALUE=DATE:20270524
 SUMMARY:全国大学国語教育学会 春季大会（玉川大学）
 DESCRIPTION:情報源: https://www.jtsj.org/taikai\n一覧: https://upopote
  nnis-gif.github.io/kokugo-kenkyukai-info/
+END:VEVENT
+BEGIN:VEVENT
+UID:ef640fbc23c0ae92d1ba@kokugo-kenkyukai-info
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:國學院大學國文學會 国語科教育（町田守弘先生ご
+ 講演）
+DESCRIPTION:時間: 午後\n一覧: https://upopotennis-gif.github.io/kokug
+ o-kenkyukai-info/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4dd3aaa72aa400e2db7@kokugo-kenkyukai-info
